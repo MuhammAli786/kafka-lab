@@ -1,0 +1,17 @@
+{"name": "bank",
+ "config": {
+   "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+   "database.hostname": "postgres",
+   "database.port": "5432", 
+   "database.user": "postgres",
+   "database.password": "pw",
+   "database.dbname": "bank",
+   "topic.prefix": "bank",
+   "plugin.name": "pgoutput",
+   "table.include.list": "public.accounts",
+   "decimal.handling.mode": "double",
+   "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+   "value.converter.schemas.enable": "false",
+   "topic.creation.default.replication.factor": "3",
+   "topic.creation.default.partitions": "3"
+ }}
